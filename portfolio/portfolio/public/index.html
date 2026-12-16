@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e1f22">
+<meta name="color-scheme" content="dark light">
+<title>Muthu Saravanan, AI and software developer</title>
+<meta name="description" content="Portfolio of Muthu Saravanan, AI and Data Science undergraduate in Coimbatore. Ask the built-in assistant about his work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet" media="print" id="fonts">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+  <a class="brand" href="#">Muthu Saravanan</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</div>
+</header>
+
+<main id="main">
+<section class="hero wrap">
+  <div>
+    <h1>I build software, and I’m learning how machines think.</h1>
+    <p class="lead">Third-year AI and Data Science student at RVS College of Engineering and Technology, Coimbatore. Software developer and technology entrepreneur.</p>
+    <p class="actions">
+      <a class="button" href="mailto:muthusaravanancbe19@gmail.com">Email me</a>
+      <a class="button ghost" href="https://github.com/cheracorporation" target="_blank" rel="noopener">View GitHub</a>
+    </p>
+  </div>
+
+  <div class="console" id="ask">
+    <h2>Ask about my work</h2>
+    <p class="hint">Answers come from my resume. You can see which parts were used.</p>
+    <div id="log" role="log" aria-label="Conversation" tabindex="0"></div>
+    <p class="sr" id="status" role="status"></p>
+    <div class="chips">
+      <button type="button">What is Nova?</button>
+      <button type="button">Which languages does he use?</button>
+      <button type="button">What is he studying?</button>
+    </div>
+    <form id="form">
+      <label class="sr" for="q">Your question</label>
+      <input id="q" maxlength="300" autocomplete="off" placeholder="Type a question" enterkeyhint="send" required>
+      <button type="submit" id="go">Ask</button>
+    </form>
+    <button type="button" class="clear" id="clear" hidden>Clear chat</button>
+    <noscript><p class="hint">The chat needs JavaScript. You can email me instead.</p></noscript>
+  </div>
+</section>
+
+<div class="light">
+  <section class="wrap" id="work">
+    <h2>Work</h2>
+    <article class="project">
+      <h3>Nova</h3>
+      <div>
+        <p>A platform for private discussion and interaction among entrepreneurs.</p>
+        <p><a href="https://github.com/cheracorporation/nova-" target="_blank" rel="noopener">Open the repository</a></p>
+      </div>
+    </article>
+    <article class="project">
+      <h3>Embedded systems and robotics</h3>
+      <div><p>Independent exploration of embedded computing, electronics, robotics and hardware-oriented engineering. This is ongoing learning rather than finished commercial or research work.</p></div>
+    </article>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <ul class="langs">
+      <li>Python</li><li>Rust</li><li>Java</li><li>JavaScript</li><li>C</li><li>C++</li><li>CUDA</li>
+    </ul>
+    <p class="note">Proficiency is self-assessed as advanced.</p>
+    <div class="three">
+      <div><h3>Intelligence</h3><p>Artificial intelligence, machine learning and data science.</p></div>
+      <div><h3>Systems</h3><p>Software architecture, GPU computing and computer engineering.</p></div>
+      <div><h3>Hardware</h3><p>Embedded systems, electronics, robotics and hardware–software integration.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="education">
+    <h2>Education</h2>
+    <article class="project">
+      <h3>RVS College of Engineering and Technology</h3>
+      <div><p>B.Tech in Artificial Intelligence and Data Science. Third year, in progress.</p></div>
+    </article>
+    <article class="project">
+      <h3>Adjharsh Vidhyalaya Matriculation Higher Secondary School</h3>
+      <div><p>Higher secondary education, Karanampettai, Tamil Nadu.</p></div>
+    </article>
+  </section>
+</div>
+
+<section class="wrap contact" id="contact">
+  <h2>Let’s build something useful.</h2>
+  <p>I want to grow as an engineer and entrepreneur by solving practical problems with others.</p>
+  <a class="mail" href="mailto:muthusaravanancbe19@gmail.com">muthusaravanancbe19@gmail.com</a>
+</section>
+</main>
+</body>
+</html>

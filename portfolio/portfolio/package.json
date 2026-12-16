@@ -1,0 +1,6 @@
+{
+  "name": "muthu-portfolio",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" }
+}

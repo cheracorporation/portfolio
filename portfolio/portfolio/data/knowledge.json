@@ -1,0 +1,10 @@
+[
+ {"id":"about","title":"Summary","text":"Muthu Saravanan is a third-year B.Tech student in Artificial Intelligence and Data Science at RVS College of Engineering and Technology, based in Coimbatore, Tamil Nadu, India. He is a software developer and technology entrepreneur, motivated by practical problem-solving."},
+ {"id":"education","title":"Education","text":"Education: B.Tech in Artificial Intelligence and Data Science at RVS College of Engineering and Technology, currently in third year. Higher secondary education at Adjharsh Vidhyalaya Matriculation Higher Secondary School, Karanampettai, Tamil Nadu."},
+ {"id":"skills","title":"Programming skills","text":"Programming languages and skills: Python, Rust, Java, JavaScript, C, C++, and CUDA for GPU computing. Muthu rates his proficiency as advanced; this is self-assessed."},
+ {"id":"interests","title":"Engineering interests","text":"Areas of interest: artificial intelligence, machine learning, data science, software engineering and architecture, GPU computing, embedded systems, electronics, robotics and automation, computer engineering, hardware-software integration, mechanical and electrical engineering."},
+ {"id":"nova","title":"Nova project","text":"Project: Nova is a private discussion platform for entrepreneurs, an initiative focused on private discussions and interaction among entrepreneurs. The code is at github.com/cheracorporation/nova-"},
+ {"id":"robotics","title":"Embedded systems and robotics","text":"Project: independent exploration of embedded computing, electronics, robotics and hardware-oriented engineering. It is exploration, not completed commercial or research work."},
+ {"id":"goal","title":"Career objective","text":"Career goal: to grow as an engineer and technology entrepreneur by building useful software and technology products, applying computing, AI and engineering to practical problems through experimentation, collaboration and continuous learning."},
+ {"id":"contact","title":"Contact","text":"Contact and hiring: reach Muthu by email at muthusaravanancbe19@gmail.com. His GitHub is github.com/cheracorporation."}
+]
